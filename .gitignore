@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables (API keys)
+.env
+.env.*
+
+# Output files
+output/
+output2/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

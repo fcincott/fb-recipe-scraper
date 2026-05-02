@@ -1,0 +1,16 @@
+{
+  "name": "fb-recipe-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Facebook recipe videos and convert them to recipe pages",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "commander": "^12.1.0",
+    "dotenv": "^17.4.2",
+    "puppeteer": "^23.6.0"
+  }
+}
